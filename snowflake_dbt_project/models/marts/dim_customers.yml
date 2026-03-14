@@ -1,0 +1,21 @@
+version: 2
+
+models:
+  - name: dim_customers
+    description: "Final customer dimension table"
+    
+    columns:
+      - name: customer_id
+        description: "Unique identifier for customer"
+        tests:
+          - not_null
+          - unique
+
+      - name: full_name
+        description: "Customer full name"
+
+      - name: city
+        description: "Customer city"
+
+      - name: country
+        description: "Customer country"

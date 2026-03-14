@@ -1,0 +1,10 @@
+version: 2
+
+sources:
+  - name: raw_data
+    description: "This is the raw_data source, which contains raw tables ingested from various data sources. These tables are not transformed and may contain duplicates or missing values."
+    database: SNOWFLAKE_LEARNING_DB
+    schema: DBT_DEV
+    tables:
+      - name: customers
+        description: "This is the customers table from the raw_data schema. It contains customer information such as customer_id, first_name, last_name, city, and country."
